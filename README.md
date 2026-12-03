@@ -56,15 +56,15 @@ Right now I'm building projects on real datasets to get stronger with Python and
 
 ## 📊 Featured Project
 
-### [Project name, e.g. Sales Performance Dashboard]
+### UrbanNest Real-Estate Business Analysis
 
-[One sentence on what the dataset is and what question the dashboard answers.]
+An end-to-end Power BI analysis of a real-estate business, covering properties, agents, leads, and marketing campaigns. The dashboards answer questions like which city brings in the most revenue and which property type sells best.
 
 | | |
 |---|---|
 | **Tools** | Power BI, Power Query, DAX |
-| **What I did** | Cleaned the raw data, set up relationships between tables, created custom measures, and built 6 dashboards that show different views of the data |
-| **Key finding** | [One real insight, e.g. "Region X had the highest returns"] |
+| **What I did** | Cleaned the raw data, set up relationships between tables, created custom measures, and built 6 dashboards that show different views of the business |
+| **Key findings** | Pune generated the most revenue, and Apartments had the highest sales. Out of 50 campaigns, CAM040 brought in the most leads (987). |
 | **Links** | [View project](LINK) |
 
 <!-- Add a dashboard screenshot here:
@@ -82,7 +82,7 @@ Right now I'm building projects on real datasets to get stronger with Python and
 
 ## 🎮 Beyond Data
 
-I build games in Unity and C#, including VR interaction prototypes and small mini-games, and I've taken part in a game jam. You can see that work on my [portfolio](https://zingy-selkie-f87a93.netlify.app/).
+I build games in Unity and C#, including VR interaction prototypes and small mini-games, and I've taken part in a game jam.
 
 ---
 
